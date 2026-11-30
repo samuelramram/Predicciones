@@ -1,109 +1,109 @@
 {
-  "mu": 0.17492751901881903,
-  "gamma": 0.26532476286832674,
+  "mu": 0.17748445553003997,
+  "gamma": 0.261924297977851,
   "rho": -0.05,
-  "n_matches": 1170,
+  "n_matches": 1178,
   "n_teams": 19,
   "half_life_days": 730,
   "ridge_lambda": 0.3,
   "converged": true,
-  "final_neg_log_lik": 2360.7578982260366,
+  "final_neg_log_lik": 2372.5101875734395,
   "teams": {
     "América": {
-      "attack": 0.2601,
-      "defense": 0.3178,
-      "n_matches": 148
+      "attack": 0.2385,
+      "defense": 0.3242,
+      "n_matches": 150
     },
     "Atlante": {
-      "attack": -0.3698,
-      "defense": -0.1014,
+      "attack": -0.3705,
+      "defense": -0.1003,
       "n_matches": 17
     },
     "Atlas": {
-      "attack": -0.052,
-      "defense": -0.1594,
-      "n_matches": 123
+      "attack": -0.0542,
+      "defense": -0.1541,
+      "n_matches": 125
     },
     "Cruz Azul": {
-      "attack": 0.2631,
-      "defense": 0.2016,
-      "n_matches": 143
+      "attack": 0.2761,
+      "defense": 0.2022,
+      "n_matches": 145
     },
     "Guadalajara": {
-      "attack": 0.0757,
-      "defense": 0.2801,
-      "n_matches": 132
+      "attack": 0.0951,
+      "defense": 0.2712,
+      "n_matches": 134
     },
     "Juárez": {
-      "attack": -0.0939,
-      "defense": -0.2288,
+      "attack": -0.0948,
+      "defense": -0.2281,
       "n_matches": 124
     },
     "León": {
-      "attack": -0.0596,
-      "defense": -0.0665,
-      "n_matches": 125
+      "attack": -0.0602,
+      "defense": -0.0842,
+      "n_matches": 127
     },
     "Mazatlán": {
-      "attack": -0.2048,
-      "defense": -0.178,
+      "attack": -0.2056,
+      "defense": -0.1775,
       "n_matches": 103
     },
     "Monterrey": {
-      "attack": 0.2069,
-      "defense": 0.0584,
-      "n_matches": 139
+      "attack": 0.2022,
+      "defense": 0.0872,
+      "n_matches": 141
     },
     "Necaxa": {
-      "attack": -0.0153,
-      "defense": -0.1609,
+      "attack": -0.016,
+      "defense": -0.16,
       "n_matches": 123
     },
     "Pachuca": {
-      "attack": 0.0719,
-      "defense": 0.1251,
-      "n_matches": 132
+      "attack": 0.079,
+      "defense": 0.1017,
+      "n_matches": 134
     },
     "Puebla": {
-      "attack": -0.2747,
-      "defense": -0.2073,
+      "attack": -0.2755,
+      "defense": -0.2066,
       "n_matches": 121
     },
     "Pumas": {
-      "attack": 0.082,
-      "defense": 0.0744,
+      "attack": 0.0812,
+      "defense": 0.0753,
       "n_matches": 137
     },
     "Querétaro": {
-      "attack": -0.2632,
-      "defense": -0.0445,
+      "attack": -0.2637,
+      "defense": -0.0437,
       "n_matches": 120
     },
     "San Luis": {
-      "attack": 0.0116,
-      "defense": -0.1147,
+      "attack": 0.0115,
+      "defense": -0.1146,
       "n_matches": 128
     },
     "Santos": {
-      "attack": -0.143,
-      "defense": -0.2162,
+      "attack": -0.1439,
+      "defense": -0.2156,
       "n_matches": 121
     },
     "Tigres": {
-      "attack": 0.0991,
-      "defense": 0.2312,
+      "attack": 0.0986,
+      "defense": 0.232,
       "n_matches": 141
     },
     "Tijuana": {
-      "attack": 0.0669,
-      "defense": -0.0179,
+      "attack": 0.0663,
+      "defense": -0.0172,
       "n_matches": 126
     },
     "Toluca": {
-      "attack": 0.3391,
-      "defense": 0.2069,
-      "n_matches": 137
+      "attack": 0.3359,
+      "defense": 0.2082,
+      "n_matches": 139
     }
   },
-  "as_of": "2026-11-23"
+  "as_of": "2026-11-30"
 }
