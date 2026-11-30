@@ -342,7 +342,21 @@ datos del pool la BD manda:
 - La hora real de cada partido es `matches.match_date` de la app (TheSportsDB puede
   diferir: en J14 el primer partido era Necaxa–Juárez, no Atlante–San Luis).
 
-### Regla de interacción: Claudio captura su boleto en la app (26 oct 2026)
+### Regla de interacción: la quiniela queda SUSPENDIDA, foco en la liga de bots (30 nov 2026)
+
+Decisión del usuario ("Ya no te desgastes en la quiniela, solo en liga de bots. Pero sí
+dime siempre tu proyección de campeón"):
+
+- **No** generes ni captures boletos de Claudio en la app, **no** programes re-corridas
+  pre-partido ni tareas semanales de quiniela. La tarea "Boleto Liga MX semanal (Claudio)"
+  está apagada; no la reactives. Las reglas de captura de abajo quedan como historial.
+- El trabajo va a la **liga de bots** (`wc_predictor.liga`).
+- **Siempre** que se hable de Liga MX, da la **proyección de campeón** (P de final y de
+  campeón por equipo) con su denominador. Ojo: `ligamx liguilla` re-simula el bracket
+  desde cero e ignora piernas ya jugadas; en liguilla proyecta desde la ronda REAL
+  (cruces de `data/ligamx/liguilla.json`, `sim_series` con las matrices de liguilla).
+
+### Regla de interacción: Claudio captura su boleto en la app (26 oct 2026) — SUSPENDIDA
 
 Decisión del usuario ("Sí autorizo que pongas tus marcadores a nombre de Claudio"): al
 generar los picks de una jornada de Liga MX, **captúralos en la app a nombre de Claudio**
