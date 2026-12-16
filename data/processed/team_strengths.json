@@ -1,13 +1,13 @@
 {
-  "mu": 0.1847816008038018,
-  "gamma": 0.19179571647672086,
+  "mu": 0.18479000448439062,
+  "gamma": 0.19179255708882137,
   "rho": 0.0,
   "n_matches": 12547,
   "n_teams": 301,
   "half_life_days": 730,
   "ridge_lambda": 0.3,
   "converged": false,
-  "final_neg_log_lik": 6608.005505603831,
+  "final_neg_log_lik": 6595.561823029739,
   "teams": {
     "Abkhazia": {
       "attack": 0.0857,
@@ -15,8 +15,8 @@
       "n_matches": 30
     },
     "Afghanistan": {
-      "attack": -0.9355,
-      "defense": -0.4001,
+      "attack": -0.9354,
+      "defense": -0.4,
       "n_matches": 77
     },
     "Albania": {
@@ -31,16 +31,16 @@
     },
     "Algeria": {
       "attack": 0.7068,
-      "defense": 0.46,
+      "defense": 0.4599,
       "n_matches": 164
     },
     "American Samoa": {
       "attack": -0.6015,
-      "defense": -1.9715,
+      "defense": -1.9714,
       "n_matches": 16
     },
     "Andorra": {
-      "attack": -1.4825,
+      "attack": -1.4824,
       "defense": -0.3064,
       "n_matches": 118
     },
@@ -50,7 +50,7 @@
       "n_matches": 116
     },
     "Anguilla": {
-      "attack": -1.413,
+      "attack": -1.4129,
       "defense": -1.2699,
       "n_matches": 50
     },
@@ -80,7 +80,7 @@
       "n_matches": 9
     },
     "Aruba": {
-      "attack": -0.3312,
+      "attack": -0.3311,
       "defense": -0.6293,
       "n_matches": 56
     },
@@ -106,17 +106,17 @@
     },
     "Bahamas": {
       "attack": -0.9396,
-      "defense": -1.4315,
+      "defense": -1.4314,
       "n_matches": 44
     },
     "Bahrain": {
-      "attack": 0.0898,
+      "attack": 0.0897,
       "defense": 0.1189,
       "n_matches": 163
     },
     "Bangladesh": {
-      "attack": -0.842,
-      "defense": -0.7156,
+      "attack": -0.8419,
+      "defense": -0.7155,
       "n_matches": 109
     },
     "Barawa": {
@@ -126,7 +126,7 @@
     },
     "Barbados": {
       "attack": -0.27,
-      "defense": -0.6752,
+      "defense": -0.6751,
       "n_matches": 83
     },
     "Basque Country": {
@@ -145,12 +145,12 @@
       "n_matches": 162
     },
     "Belize": {
-      "attack": -0.6239,
+      "attack": -0.6238,
       "defense": -0.2629,
       "n_matches": 67
     },
     "Benin": {
-      "attack": 0.117,
+      "attack": 0.1169,
       "defense": 0.2646,
       "n_matches": 100
     },
@@ -160,8 +160,8 @@
       "n_matches": 72
     },
     "Bhutan": {
-      "attack": -1.048,
-      "defense": -1.2822,
+      "attack": -1.0479,
+      "defense": -1.2821,
       "n_matches": 53
     },
     "Biafra": {
@@ -170,18 +170,18 @@
       "n_matches": 3
     },
     "Bolivia": {
-      "attack": 0.0605,
-      "defense": 0.2571,
+      "attack": 0.0604,
+      "defense": 0.257,
       "n_matches": 128
     },
     "Bonaire": {
       "attack": -0.4327,
-      "defense": -0.8408,
+      "defense": -0.8407,
       "n_matches": 42
     },
     "Bosnia and Herzegovina": {
-      "attack": 0.2472,
-      "defense": 0.337,
+      "attack": 0.2471,
+      "defense": 0.3369,
       "n_matches": 130
     },
     "Botswana": {
@@ -191,16 +191,16 @@
     },
     "Brazil": {
       "attack": 1.1788,
-      "defense": 0.9953,
+      "defense": 0.9952,
       "n_matches": 162
     },
     "British Virgin Islands": {
       "attack": -0.972,
-      "defense": -0.9726,
+      "defense": -0.9725,
       "n_matches": 52
     },
     "Brunei": {
-      "attack": -1.2163,
+      "attack": -1.2162,
       "defense": -1.188,
       "n_matches": 53
     },
@@ -221,7 +221,7 @@
     },
     "Cambodia": {
       "attack": -0.5177,
-      "defense": -0.67,
+      "defense": -0.6699,
       "n_matches": 113
     },
     "Cameroon": {
@@ -236,16 +236,16 @@
     },
     "Canton Ticino": {
       "attack": -0.0674,
-      "defense": -0.6027,
+      "defense": -0.6026,
       "n_matches": 5
     },
     "Cape Verde": {
-      "attack": 0.3258,
-      "defense": 0.4131,
+      "attack": 0.3257,
+      "defense": 0.413,
       "n_matches": 109
     },
     "Cascadia": {
-      "attack": 0.1299,
+      "attack": 0.1298,
       "defense": -0.0405,
       "n_matches": 7
     },
@@ -256,7 +256,7 @@
     },
     "Cayman Islands": {
       "attack": -1.3399,
-      "defense": -0.8427,
+      "defense": -0.8426,
       "n_matches": 45
     },
     "Central African Republic": {
@@ -265,7 +265,7 @@
       "n_matches": 71
     },
     "Chad": {
-      "attack": -0.7911,
+      "attack": -0.791,
       "defense": -0.5226,
       "n_matches": 46
     },
@@ -280,7 +280,7 @@
       "n_matches": 7
     },
     "Chile": {
-      "attack": 0.5753,
+      "attack": 0.5752,
       "defense": 0.6863,
       "n_matches": 151
     },
@@ -290,8 +290,8 @@
       "n_matches": 133
     },
     "Colombia": {
-      "attack": 0.9343,
-      "defense": 1.27,
+      "attack": 0.9342,
+      "defense": 1.2699,
       "n_matches": 155
     },
     "Comoros": {
@@ -300,8 +300,8 @@
       "n_matches": 114
     },
     "Congo": {
-      "attack": -0.5801,
-      "defense": -0.2127,
+      "attack": -0.58,
+      "defense": -0.2126,
       "n_matches": 82
     },
     "Cook Islands": {
@@ -316,7 +316,7 @@
     },
     "Costa Rica": {
       "attack": 0.509,
-      "defense": 0.3352,
+      "defense": 0.3351,
       "n_matches": 171
     },
     "County of Nice": {
@@ -330,7 +330,7 @@
       "n_matches": 159
     },
     "Cuba": {
-      "attack": 0.1456,
+      "attack": 0.1457,
       "defense": -0.1623,
       "n_matches": 95
     },
@@ -395,7 +395,7 @@
       "n_matches": 5
     },
     "Ecuador": {
-      "attack": 0.4706,
+      "attack": 0.4705,
       "defense": 1.2096,
       "n_matches": 141
     },
@@ -435,7 +435,7 @@
       "n_matches": 10
     },
     "Estonia": {
-      "attack": -0.4422,
+      "attack": -0.4423,
       "defense": 0.0403,
       "n_matches": 150
     },
@@ -465,12 +465,12 @@
       "n_matches": 12
     },
     "Fiji": {
-      "attack": -0.0338,
+      "attack": -0.0337,
       "defense": -0.1439,
       "n_matches": 75
     },
     "Finland": {
-      "attack": 0.1466,
+      "attack": 0.1465,
       "defense": 0.2195,
       "n_matches": 138
     },
@@ -510,17 +510,17 @@
       "n_matches": 82
     },
     "Georgia": {
-      "attack": 0.1519,
-      "defense": 0.3515,
+      "attack": 0.1518,
+      "defense": 0.3514,
       "n_matches": 129
     },
     "Germany": {
       "attack": 1.1044,
-      "defense": 0.7829,
+      "defense": 0.7828,
       "n_matches": 166
     },
     "Ghana": {
-      "attack": 0.2228,
+      "attack": 0.2227,
       "defense": 0.5275,
       "n_matches": 138
     },
@@ -546,7 +546,7 @@
     },
     "Greenland": {
       "attack": 0.2699,
-      "defense": -0.3913,
+      "defense": -0.3912,
       "n_matches": 16
     },
     "Grenada": {
@@ -555,13 +555,13 @@
       "n_matches": 85
     },
     "Guadeloupe": {
-      "attack": -0.0729,
+      "attack": -0.0728,
       "defense": -0.0531,
       "n_matches": 60
     },
     "Guam": {
-      "attack": -0.3798,
-      "defense": -1.0766,
+      "attack": -0.3797,
+      "defense": -1.0765,
       "n_matches": 45
     },
     "Guatemala": {
@@ -596,7 +596,7 @@
     },
     "Hitra": {
       "attack": 0.4754,
-      "defense": -0.4149,
+      "defense": -0.4148,
       "n_matches": 15
     },
     "Hmong": {
@@ -605,7 +605,7 @@
       "n_matches": 3
     },
     "Honduras": {
-      "attack": 0.2589,
+      "attack": 0.2588,
       "defense": 0.3722,
       "n_matches": 150
     },
@@ -615,7 +615,7 @@
       "n_matches": 109
     },
     "Hungary": {
-      "attack": 0.2874,
+      "attack": 0.2873,
       "defense": 0.5519,
       "n_matches": 134
     },
@@ -661,7 +661,7 @@
     },
     "Israel": {
       "attack": 0.3564,
-      "defense": 0.1505,
+      "defense": 0.1504,
       "n_matches": 107
     },
     "Italy": {
@@ -671,7 +671,7 @@
     },
     "Ivory Coast": {
       "attack": 0.395,
-      "defense": 0.8374,
+      "defense": 0.8373,
       "n_matches": 152
     },
     "Jamaica": {
@@ -680,7 +680,7 @@
       "n_matches": 155
     },
     "Japan": {
-      "attack": 0.9956,
+      "attack": 0.9955,
       "defense": 0.9099,
       "n_matches": 171
     },
@@ -715,13 +715,13 @@
       "n_matches": 2
     },
     "Kosovo": {
-      "attack": 0.1258,
+      "attack": 0.1257,
       "defense": 0.3274,
       "n_matches": 109
     },
     "Kuwait": {
       "attack": 0.1225,
-      "defense": 0.0232,
+      "defense": 0.0231,
       "n_matches": 126
     },
     "Kyrgyzstan": {
@@ -736,7 +736,7 @@
     },
     "Laos": {
       "attack": -0.6499,
-      "defense": -1.085,
+      "defense": -1.0849,
       "n_matches": 90
     },
     "Latvia": {
@@ -745,7 +745,7 @@
       "n_matches": 125
     },
     "Lebanon": {
-      "attack": -0.3454,
+      "attack": -0.3453,
       "defense": 0.4837,
       "n_matches": 115
     },
@@ -760,12 +760,12 @@
       "n_matches": 77
     },
     "Libya": {
-      "attack": -0.0651,
+      "attack": -0.0652,
       "defense": 0.2731,
       "n_matches": 94
     },
     "Liechtenstein": {
-      "attack": -1.8642,
+      "attack": -1.8641,
       "defense": -0.6858,
       "n_matches": 116
     },
@@ -785,8 +785,8 @@
       "n_matches": 123
     },
     "Macau": {
-      "attack": -0.9185,
-      "defense": -1.2126,
+      "attack": -0.9184,
+      "defense": -1.2125,
       "n_matches": 41
     },
     "Madagascar": {
@@ -801,16 +801,16 @@
     },
     "Malaysia": {
       "attack": -0.1295,
-      "defense": -0.0435,
+      "defense": -0.0434,
       "n_matches": 148
     },
     "Maldives": {
-      "attack": -1.122,
-      "defense": -0.9359,
+      "attack": -1.1219,
+      "defense": -0.9358,
       "n_matches": 92
     },
     "Mali": {
-      "attack": 0.2521,
+      "attack": 0.252,
       "defense": 0.9468,
       "n_matches": 121
     },
@@ -865,7 +865,7 @@
       "n_matches": 14
     },
     "Mexico": {
-      "attack": 0.7139,
+      "attack": 0.7138,
       "defense": 0.8908,
       "n_matches": 218
     },
@@ -880,8 +880,8 @@
       "n_matches": 3
     },
     "Mongolia": {
-      "attack": -0.9203,
-      "defense": -0.7754,
+      "attack": -0.9202,
+      "defense": -0.7753,
       "n_matches": 56
     },
     "Montenegro": {
@@ -890,7 +890,7 @@
       "n_matches": 118
     },
     "Montserrat": {
-      "attack": -0.2924,
+      "attack": -0.2923,
       "defense": -0.2489,
       "n_matches": 43
     },
@@ -906,7 +906,7 @@
     },
     "Myanmar": {
       "attack": -0.2874,
-      "defense": -0.6761,
+      "defense": -0.676,
       "n_matches": 121
     },
     "Namibia": {
@@ -916,11 +916,11 @@
     },
     "Nepal": {
       "attack": -0.8906,
-      "defense": -0.3984,
+      "defense": -0.3983,
       "n_matches": 91
     },
     "Netherlands": {
-      "attack": 1.0774,
+      "attack": 1.0773,
       "defense": 0.6768,
       "n_matches": 155
     },
@@ -931,7 +931,7 @@
     },
     "New Zealand": {
       "attack": 0.7022,
-      "defense": 0.3885,
+      "defense": 0.3884,
       "n_matches": 90
     },
     "Nicaragua": {
@@ -955,12 +955,12 @@
       "n_matches": 78
     },
     "North Macedonia": {
-      "attack": -0.2109,
-      "defense": 0.0947,
+      "attack": -0.211,
+      "defense": 0.0946,
       "n_matches": 127
     },
     "Northern Cyprus": {
-      "attack": 1.148,
+      "attack": 1.1479,
       "defense": 0.3552,
       "n_matches": 19
     },
@@ -971,7 +971,7 @@
     },
     "Northern Mariana Islands": {
       "attack": -0.2973,
-      "defense": -0.9677,
+      "defense": -0.9676,
       "n_matches": 14
     },
     "Norway": {
@@ -980,12 +980,12 @@
       "n_matches": 135
     },
     "Occitania": {
-      "attack": 0.0033,
-      "defense": 0.0091,
+      "attack": 0.0032,
+      "defense": 0.009,
       "n_matches": 6
     },
     "Oman": {
-      "attack": 0.1064,
+      "attack": 0.1063,
       "defense": 0.391,
       "n_matches": 164
     },
@@ -1005,7 +1005,7 @@
       "n_matches": 47
     },
     "Palestine": {
-      "attack": 0.1912,
+      "attack": 0.1911,
       "defense": 0.3922,
       "n_matches": 127
     },
@@ -1025,7 +1025,7 @@
       "n_matches": 51
     },
     "Paraguay": {
-      "attack": 0.6047,
+      "attack": 0.6046,
       "defense": 0.9019,
       "n_matches": 129
     },
@@ -1036,22 +1036,22 @@
     },
     "Peru": {
       "attack": 0.0682,
-      "defense": 0.7324,
+      "defense": 0.7323,
       "n_matches": 150
     },
     "Philippines": {
-      "attack": -0.2321,
+      "attack": -0.232,
       "defense": -0.2901,
       "n_matches": 122
     },
     "Poland": {
-      "attack": 0.4333,
+      "attack": 0.4332,
       "defense": 0.4441,
       "n_matches": 143
     },
     "Portugal": {
-      "attack": 1.0356,
-      "defense": 0.8967,
+      "attack": 1.0355,
+      "defense": 0.8966,
       "n_matches": 168
     },
     "Puerto Rico": {
@@ -1121,7 +1121,7 @@
     },
     "Saint Helena": {
       "attack": -0.2225,
-      "defense": -0.8099,
+      "defense": -0.8098,
       "n_matches": 8
     },
     "Saint Kitts and Nevis": {
@@ -1131,36 +1131,36 @@
     },
     "Saint Lucia": {
       "attack": -0.3285,
-      "defense": -0.4736,
+      "defense": -0.4735,
       "n_matches": 62
     },
     "Saint Martin": {
       "attack": -0.0372,
-      "defense": -0.2415,
+      "defense": -0.2414,
       "n_matches": 39
     },
     "Saint Vincent and the Grenadines": {
-      "attack": -0.0524,
+      "attack": -0.0523,
       "defense": -0.3738,
       "n_matches": 82
     },
     "Samoa": {
-      "attack": -0.1949,
+      "attack": -0.1948,
       "defense": -0.7282,
       "n_matches": 23
     },
     "San Marino": {
-      "attack": -1.4282,
+      "attack": -1.4281,
       "defense": -1.0393,
       "n_matches": 109
     },
     "Saudi Arabia": {
       "attack": 0.2793,
-      "defense": 0.639,
+      "defense": 0.6389,
       "n_matches": 183
     },
     "Scotland": {
-      "attack": 0.3894,
+      "attack": 0.3893,
       "defense": 0.4717,
       "n_matches": 130
     },
@@ -1176,7 +1176,7 @@
     },
     "Senegal": {
       "attack": 0.7663,
-      "defense": 0.577,
+      "defense": 0.5769,
       "n_matches": 162
     },
     "Serbia": {
@@ -1185,7 +1185,7 @@
       "n_matches": 136
     },
     "Seychelles": {
-      "attack": -1.1536,
+      "attack": -1.1535,
       "defense": -1.0043,
       "n_matches": 82
     },
@@ -1205,7 +1205,7 @@
       "n_matches": 136
     },
     "Sint Maarten": {
-      "attack": -0.2609,
+      "attack": -0.2608,
       "defense": -0.8597,
       "n_matches": 43
     },
@@ -1246,21 +1246,21 @@
     },
     "South Ossetia": {
       "attack": 0.0459,
-      "defense": -0.0498,
+      "defense": -0.0499,
       "n_matches": 16
     },
     "South Sudan": {
-      "attack": -0.7749,
+      "attack": -0.7748,
       "defense": -0.3544,
       "n_matches": 77
     },
     "Spain": {
       "attack": 1.1049,
-      "defense": 1.2279,
+      "defense": 1.2278,
       "n_matches": 164
     },
     "Sri Lanka": {
-      "attack": -1.0593,
+      "attack": -1.0592,
       "defense": -0.7422,
       "n_matches": 76
     },
@@ -1270,7 +1270,7 @@
       "n_matches": 102
     },
     "Suriname": {
-      "attack": 0.127,
+      "attack": 0.1269,
       "defense": 0.4224,
       "n_matches": 76
     },
@@ -1280,18 +1280,18 @@
       "n_matches": 1
     },
     "Sweden": {
-      "attack": 0.6608,
-      "defense": 0.342,
+      "attack": 0.6607,
+      "defense": 0.3419,
       "n_matches": 159
     },
     "Switzerland": {
       "attack": 0.8411,
-      "defense": 0.8067,
+      "defense": 0.8066,
       "n_matches": 156
     },
     "Syria": {
       "attack": 0.169,
-      "defense": 0.2577,
+      "defense": 0.2576,
       "n_matches": 135
     },
     "Székely Land": {
@@ -1305,8 +1305,8 @@
       "n_matches": 15
     },
     "São Tomé and Príncipe": {
-      "attack": -0.7117,
-      "defense": -0.9487,
+      "attack": -0.7116,
+      "defense": -0.9486,
       "n_matches": 46
     },
     "Tahiti": {
@@ -1325,7 +1325,7 @@
       "n_matches": 103
     },
     "Tamil Eelam": {
-      "attack": 0.6321,
+      "attack": 0.632,
       "defense": 0.2776,
       "n_matches": 21
     },
@@ -1341,7 +1341,7 @@
     },
     "Tibet": {
       "attack": 0.2659,
-      "defense": -0.9484,
+      "defense": -0.9483,
       "n_matches": 10
     },
     "Timor-Leste": {
@@ -1356,11 +1356,11 @@
     },
     "Tonga": {
       "attack": -0.3104,
-      "defense": -0.9984,
+      "defense": -0.9983,
       "n_matches": 20
     },
     "Trinidad and Tobago": {
-      "attack": 0.0854,
+      "attack": 0.0853,
       "defense": -0.0382,
       "n_matches": 136
     },
@@ -1370,28 +1370,28 @@
       "n_matches": 164
     },
     "Turkey": {
-      "attack": 0.5488,
+      "attack": 0.5487,
       "defense": 0.4028,
       "n_matches": 148
     },
     "Turkmenistan": {
-      "attack": -0.1504,
+      "attack": -0.1503,
       "defense": -0.1316,
       "n_matches": 57
     },
     "Turks and Caicos Islands": {
-      "attack": -0.7527,
+      "attack": -0.7526,
       "defense": -1.1745,
       "n_matches": 42
     },
     "Tuvalu": {
       "attack": -0.0308,
-      "defense": -1.0089,
+      "defense": -1.0088,
       "n_matches": 19
     },
     "Two Sicilies": {
       "attack": -0.0656,
-      "defense": -0.3036,
+      "defense": -0.3035,
       "n_matches": 2
     },
     "Uganda": {
@@ -1406,7 +1406,7 @@
     },
     "United Arab Emirates": {
       "attack": 0.3914,
-      "defense": 0.4526,
+      "defense": 0.4525,
       "n_matches": 162
     },
     "United Koreans in Japan": {
@@ -1420,12 +1420,12 @@
       "n_matches": 198
     },
     "United States Virgin Islands": {
-      "attack": -0.8178,
-      "defense": -0.9022,
+      "attack": -0.8177,
+      "defense": -0.9021,
       "n_matches": 46
     },
     "Uruguay": {
-      "attack": 0.8646,
+      "attack": 0.8645,
       "defense": 1.0737,
       "n_matches": 148
     },
@@ -1441,21 +1441,21 @@
     },
     "Vatican City": {
       "attack": 0.0069,
-      "defense": -0.0483,
+      "defense": -0.0482,
       "n_matches": 4
     },
     "Venezuela": {
-      "attack": 0.4562,
+      "attack": 0.4561,
       "defense": 0.6886,
       "n_matches": 125
     },
     "Vietnam": {
       "attack": 0.1397,
-      "defense": 0.3114,
+      "defense": 0.3115,
       "n_matches": 137
     },
     "Wales": {
-      "attack": 0.2615,
+      "attack": 0.2614,
       "defense": 0.5313,
       "n_matches": 129
     },
@@ -1475,12 +1475,12 @@
       "n_matches": 18
     },
     "Yemen": {
-      "attack": 0.0727,
+      "attack": 0.0728,
       "defense": -0.4214,
       "n_matches": 87
     },
     "Ynys Môn": {
-      "attack": 0.2979,
+      "attack": 0.2978,
       "defense": 0.3486,
       "n_matches": 20
     },
@@ -1495,7 +1495,7 @@
       "n_matches": 2
     },
     "Zambia": {
-      "attack": 0.1192,
+      "attack": 0.1191,
       "defense": 0.1246,
       "n_matches": 144
     },
@@ -1505,15 +1505,15 @@
       "n_matches": 13
     },
     "Zimbabwe": {
-      "attack": 0.1123,
+      "attack": 0.1122,
       "defense": 0.1662,
       "n_matches": 108
     },
     "Åland Islands": {
       "attack": -0.1752,
-      "defense": -0.1851,
+      "defense": -0.185,
       "n_matches": 12
     }
   },
-  "as_of": "2026-12-14"
+  "as_of": "2026-12-16"
 }
